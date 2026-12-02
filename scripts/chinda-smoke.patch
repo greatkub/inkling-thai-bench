@@ -1,0 +1,212 @@
+diff --git a/evalscope/benchmarks/ifeval-th/ifeval_th_adapter.py b/evalscope/benchmarks/ifeval-th/ifeval_th_adapter.py
+index 7a8c036..67e491b 100644
+--- a/evalscope/benchmarks/ifeval-th/ifeval_th_adapter.py
++++ b/evalscope/benchmarks/ifeval-th/ifeval_th_adapter.py
+@@ -177,26 +177,30 @@ class IFEvalThAdapter(DefaultDataAdapter):
+         return [
+             AggScore(
+                 score=prompt_level_strict_sum / n * 100 if n > 0 else 0,
++                num=n,
+                 metric_name='prompt_level_strict',
+                 aggregation_name='mean',
+                 category='default'
+             ),
+             AggScore(
+                 score=prompt_level_loose_sum / n * 100 if n > 0 else 0,
++                num=n,
+                 metric_name='prompt_level_loose',
+                 aggregation_name='mean',
+                 category='default'
+             ),
+             AggScore(
+                 score=inst_level_strict_sum / n * 100 if n > 0 else 0,
++                num=n,
+                 metric_name='inst_level_strict',
+                 aggregation_name='mean',
+                 category='default'
+             ),
+             AggScore(
+                 score=inst_level_loose_sum / n * 100 if n > 0 else 0,
++                num=n,
+                 metric_name='inst_level_loose',
+                 aggregation_name='mean',
+                 category='default'
+             )
+-        ]
+\ No newline at end of file
++        ]
+diff --git a/evalscope/benchmarks/ifeval-th/instructions.py b/evalscope/benchmarks/ifeval-th/instructions.py
+index 9ed60b3..e195b77 100644
+--- a/evalscope/benchmarks/ifeval-th/instructions.py
++++ b/evalscope/benchmarks/ifeval-th/instructions.py
+@@ -21,7 +21,7 @@ import re
+ import string
+ from typing import Dict, Optional, Sequence, Union
+ 
+-from evalscope.benchmarks.ifeval import instructions_util
++from . import instructions_util
+ 
+ _InstructionArgsDtype = Optional[Dict[str, Union[int, str, Sequence[str]]]]
+ 
+diff --git a/evalscope/benchmarks/ifeval-th/instructions_registry.py b/evalscope/benchmarks/ifeval-th/instructions_registry.py
+index 101345c..ea3bc93 100644
+--- a/evalscope/benchmarks/ifeval-th/instructions_registry.py
++++ b/evalscope/benchmarks/ifeval-th/instructions_registry.py
+@@ -13,7 +13,7 @@
+ # limitations under the License.
+ """Registry of all instructions."""
+ 
+-from evalscope.benchmarks.ifeval import instructions
++from . import instructions
+ 
+ _KEYWORD = 'keywords:'
+ 
+diff --git a/evalscope/benchmarks/ifeval-th/utils.py b/evalscope/benchmarks/ifeval-th/utils.py
+index bad0ed8..f827242 100644
+--- a/evalscope/benchmarks/ifeval-th/utils.py
++++ b/evalscope/benchmarks/ifeval-th/utils.py
+@@ -2,7 +2,7 @@ import dataclasses
+ import re
+ from typing import Dict, Optional, Union
+ 
+-from evalscope.benchmarks.ifeval import instructions_registry
++from . import instructions_registry
+ 
+ 
+ @dataclasses.dataclass
+diff --git a/evalscope/benchmarks/openthaieval/openthaieval_adapter.py b/evalscope/benchmarks/openthaieval/openthaieval_adapter.py
+index 1163de0..a660c1e 100644
+--- a/evalscope/benchmarks/openthaieval/openthaieval_adapter.py
++++ b/evalscope/benchmarks/openthaieval/openthaieval_adapter.py
+@@ -5,17 +5,22 @@ Using iapp/openthaieval dataset from HuggingFace
+ """
+ 
+ import re
++from pathlib import Path
+ from typing import Any, Dict, List
+ 
+ from evalscope.api.benchmark import BenchmarkMeta, DefaultDataAdapter
+-from evalscope.api.dataset import Sample
++from evalscope.api.dataset import MemoryDataset, Sample
+ from evalscope.api.evaluator import TaskState
++from evalscope.api.messages import ChatMessageUser, ContentImage, ContentText
+ from evalscope.api.registry import register_benchmark
+ from evalscope.benchmarks.utils import strip_thinking_blocks
+ from evalscope.constants import Tags
+ from evalscope.utils.logger import get_logger
+ 
+ logger = get_logger()
++IMAGE_PATTERN = re.compile(
++    r'!\[[^\]]*\]\(\s*(https://static\.monkeyeveryday\.com/library/exercise-tank/asset-pool/([a-z0-9]+))\s*\)'
++)
+ 
+ 
+ # Available subsets from iapp/openthaieval
+@@ -67,13 +72,29 @@ class OpenThaiEvalAdapter(DefaultDataAdapter):
+             samples = samples[:self.limit]
+ 
+         # Return as dict with subset name as key, empty dict for fewshot
+-        test_dataset = {'all': samples}  # Use 'all' as the subset name
++        test_dataset = {'all': MemoryDataset(samples, name='all', location=self.dataset_id)}
+         fewshot_dataset = {}
+ 
+         return test_dataset, fewshot_dataset
+ 
+     def load_data(self, *args, **kwargs) -> List[Dict[str, Any]]:
+         """Load dataset from HuggingFace."""
++        if Path(self.dataset_id).is_file():
++            import pandas as pd
++
++            frame = pd.read_parquet(self.dataset_id)
++            eligible = (
++                frame['isAnswerable'] & frame['isMultipleChoice'] & frame['isSingleChoiceSolution']
++                & frame['answer_key'].str.fullmatch('[1-9]', na=False)
++            )
++            if not self.extra_params.get('image_dir'):
++                eligible &= ~frame['requires_image']
++            records = frame.loc[eligible].to_dict('records')
++            if not records or (self.limit and len(records) < self.limit):
++                raise ValueError(f'Insufficient answerable records in {self.dataset_id}')
++            logger.info('OpenThaiEval selected %d of %d records', len(records), len(frame))
++            return records
++
+         try:
+             # First try loading with datasets library
+             from datasets import load_dataset
+@@ -147,6 +168,23 @@ class OpenThaiEvalAdapter(DefaultDataAdapter):
+ คำถาม: {instruction}
+ Choice: {choices}"""
+ 
++        image_dir = self.extra_params.get('image_dir')
++        if image_dir and record.get('requires_image'):
++            parts = []
++            previous_end = 0
++            images = list(IMAGE_PATTERN.finditer(prompt))
++            if not images or len(images) != prompt.count('!['):
++                raise ValueError(f"Unsupported image markup in {record['item_id']}")
++            for image in images:
++                path = Path(image_dir) / f'{image.group(2)}.png'
++                if not path.is_file():
++                    raise FileNotFoundError(path)
++                parts.append(ContentText(text=prompt[previous_end:image.start()]))
++                parts.append(ContentImage(image=str(path)))
++                previous_end = image.end()
++            parts.append(ContentText(text=prompt[previous_end:]))
++            prompt = [ChatMessageUser(content=parts)]
++
+         # Clean up and normalize the target
+         target = record.get('result', '').strip()
+ 
+@@ -158,13 +196,17 @@ Choice: {choices}"""
+         answer_match = re.search(r'\([1-9a-zA-Zก-ฮ]\)', target)
+         if answer_match:
+             target = answer_match.group()
++        if isinstance(record.get('answer_key'), str) and re.fullmatch('[1-9]', record['answer_key']):
++            target = f"({record['answer_key']})"
+ 
+         return Sample(
+             input=prompt,
+             target=target,
+             metadata={
+                 'question_id': record.get('question_id', ''),
++                'item_id': record.get('item_id', ''),
+                 'exam_type': record.get('exam_type', ''),
++                'requires_image': record.get('requires_image', False),
+                 'year': record.get('year', ''),
+                 'instruction': instruction,
+                 'choices': choices,
+@@ -209,4 +251,4 @@ Choice: {choices}"""
+         if num_match:
+             return f"({num_match.group()})"
+ 
+-        return answer.strip()
+\ No newline at end of file
++        return answer.strip()
+diff --git a/evalscope/models/openai_compatible_wrapper.py b/evalscope/models/openai_compatible_wrapper.py
+index 97f9223..ffa1cf0 100644
+--- a/evalscope/models/openai_compatible_wrapper.py
++++ b/evalscope/models/openai_compatible_wrapper.py
+@@ -3,6 +3,7 @@ Wrapper for OpenAI compatible API with enhanced error handling.
+ This wrapper helps handle 500 errors and other issues gracefully.
+ """
+ 
++import os
+ import time
+ import logging
+ from typing import Dict, Any, Optional
+@@ -102,6 +103,8 @@ class RobustOpenAIClient:
+ 
+         # If all retries failed, return a fallback response
+         logger.error(f"All {self.max_retries} attempts failed")
++        if os.environ.get('CHINDA_FAIL_ON_API_ERROR') == '1':
++            raise RuntimeError('Model request exhausted retries') from last_error
+         return self._create_fallback_response(kwargs)
+ 
+     def _create_fallback_response(self, request_kwargs: Dict[str, Any]) -> Any:
+@@ -148,4 +151,4 @@ def wrap_openai_client(client):
+         return wrapper.chat_completions_create(**kwargs)
+ 
+     client.chat.completions.create = wrapped_create
+-    return client
+\ No newline at end of file
++    return client

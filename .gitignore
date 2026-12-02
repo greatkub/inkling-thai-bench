@@ -1,0 +1,5 @@
+/.chinda-eval/
+/.local/
+/.venv/
+/outputs/
+__pycache__/

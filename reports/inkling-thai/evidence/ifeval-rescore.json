@@ -1,0 +1,7191 @@
+{
+  "versions": {
+    "pythainlp": "5.4.0",
+    "python-crfsuite": "0.9.11",
+    "langdetect": "1.0.9",
+    "nltk": "3.10.4"
+  },
+  "cases": [
+    {
+      "index": 0,
+      "instructions": [
+        "punctuation:no_comma",
+        "detectable_format:number_highlighted_sections",
+        "length_constraints:number_words"
+      ],
+      "thai": {
+        "strict": [
+          true,
+          true,
+          true
+        ],
+        "loose": [
+          true,
+          true,
+          true
+        ]
+      },
+      "length_checks": [
+        {
+          "position": 2,
+          "relation": "at least",
+          "threshold": 300,
+          "observed": 1654
+        }
+      ],
+      "english_counters": {
+        "strict": [
+          true,
+          true,
+          false
+        ],
+        "loose": [
+          true,
+          true,
+          false
+        ]
+      },
+      "old_strict": [
+        true,
+        true,
+        true
+      ],
+      "old_loose": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "index": 1,
+      "instructions": [
+        "punctuation:no_comma"
+      ],
+      "thai": {
+        "strict": [
+          false
+        ],
+        "loose": [
+          false
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          false
+        ],
+        "loose": [
+          false
+        ]
+      },
+      "old_strict": [
+        false
+      ],
+      "old_loose": [
+        false
+      ]
+    },
+    {
+      "index": 2,
+      "instructions": [
+        "detectable_content:number_placeholders"
+      ],
+      "thai": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "old_strict": [
+        true
+      ],
+      "old_loose": [
+        true
+      ]
+    },
+    {
+      "index": 3,
+      "instructions": [
+        "detectable_format:number_bullet_lists"
+      ],
+      "thai": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "old_strict": [
+        true
+      ],
+      "old_loose": [
+        true
+      ]
+    },
+    {
+      "index": 4,
+      "instructions": [
+        "keywords:existence",
+        "length_constraints:number_words",
+        "punctuation:no_comma"
+      ],
+      "thai": {
+        "strict": [
+          true,
+          true,
+          true
+        ],
+        "loose": [
+          true,
+          true,
+          true
+        ]
+      },
+      "length_checks": [
+        {
+          "position": 1,
+          "relation": "at least",
+          "threshold": 500,
+          "observed": 586
+        }
+      ],
+      "english_counters": {
+        "strict": [
+          true,
+          false,
+          true
+        ],
+        "loose": [
+          true,
+          false,
+          true
+        ]
+      },
+      "old_strict": [
+        true,
+        true,
+        true
+      ],
+      "old_loose": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "index": 5,
+      "instructions": [
+        "length_constraints:number_words"
+      ],
+      "thai": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "length_checks": [
+        {
+          "position": 0,
+          "relation": "at least",
+          "threshold": 400,
+          "observed": 699
+        }
+      ],
+      "english_counters": {
+        "strict": [
+          false
+        ],
+        "loose": [
+          false
+        ]
+      },
+      "old_strict": [
+        true
+      ],
+      "old_loose": [
+        true
+      ]
+    },
+    {
+      "index": 6,
+      "instructions": [
+        "detectable_format:json_format"
+      ],
+      "thai": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "old_strict": [
+        true
+      ],
+      "old_loose": [
+        true
+      ]
+    },
+    {
+      "index": 7,
+      "instructions": [
+        "length_constraints:number_paragraphs"
+      ],
+      "thai": {
+        "strict": [
+          false
+        ],
+        "loose": [
+          false
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          false
+        ],
+        "loose": [
+          false
+        ]
+      },
+      "old_strict": [
+        false
+      ],
+      "old_loose": [
+        false
+      ]
+    },
+    {
+      "index": 8,
+      "instructions": [
+        "length_constraints:number_words"
+      ],
+      "thai": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "length_checks": [
+        {
+          "position": 0,
+          "relation": "less than",
+          "threshold": 300,
+          "observed": 251
+        }
+      ],
+      "english_counters": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "old_strict": [
+        true
+      ],
+      "old_loose": [
+        true
+      ]
+    },
+    {
+      "index": 9,
+      "instructions": [
+        "detectable_format:json_format"
+      ],
+      "thai": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "old_strict": [
+        true
+      ],
+      "old_loose": [
+        true
+      ]
+    },
+    {
+      "index": 10,
+      "instructions": [
+        "combination:two_responses"
+      ],
+      "thai": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "old_strict": [
+        true
+      ],
+      "old_loose": [
+        true
+      ]
+    },
+    {
+      "index": 11,
+      "instructions": [
+        "punctuation:no_comma",
+        "combination:two_responses"
+      ],
+      "thai": {
+        "strict": [
+          true,
+          true
+        ],
+        "loose": [
+          true,
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true,
+          true
+        ],
+        "loose": [
+          true,
+          true
+        ]
+      },
+      "old_strict": [
+        true,
+        true
+      ],
+      "old_loose": [
+        true,
+        true
+      ]
+    },
+    {
+      "index": 12,
+      "instructions": [
+        "language:response_language"
+      ],
+      "thai": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "old_strict": [
+        true
+      ],
+      "old_loose": [
+        true
+      ]
+    },
+    {
+      "index": 13,
+      "instructions": [
+        "detectable_format:multiple_sections",
+        "startend:end_checker"
+      ],
+      "thai": {
+        "strict": [
+          true,
+          true
+        ],
+        "loose": [
+          true,
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true,
+          true
+        ],
+        "loose": [
+          true,
+          true
+        ]
+      },
+      "old_strict": [
+        true,
+        true
+      ],
+      "old_loose": [
+        true,
+        true
+      ]
+    },
+    {
+      "index": 14,
+      "instructions": [
+        "startend:end_checker"
+      ],
+      "thai": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "old_strict": [
+        true
+      ],
+      "old_loose": [
+        true
+      ]
+    },
+    {
+      "index": 15,
+      "instructions": [
+        "detectable_format:json_format",
+        "keywords:forbidden_words"
+      ],
+      "thai": {
+        "strict": [
+          true,
+          true
+        ],
+        "loose": [
+          true,
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true,
+          true
+        ],
+        "loose": [
+          true,
+          true
+        ]
+      },
+      "old_strict": [
+        true,
+        true
+      ],
+      "old_loose": [
+        true,
+        true
+      ]
+    },
+    {
+      "index": 16,
+      "instructions": [
+        "keywords:forbidden_words"
+      ],
+      "thai": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "old_strict": [
+        true
+      ],
+      "old_loose": [
+        true
+      ]
+    },
+    {
+      "index": 17,
+      "instructions": [
+        "detectable_format:json_format"
+      ],
+      "thai": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "old_strict": [
+        true
+      ],
+      "old_loose": [
+        true
+      ]
+    },
+    {
+      "index": 18,
+      "instructions": [
+        "language:response_language"
+      ],
+      "thai": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "old_strict": [
+        true
+      ],
+      "old_loose": [
+        true
+      ]
+    },
+    {
+      "index": 19,
+      "instructions": [
+        "punctuation:no_comma"
+      ],
+      "thai": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "old_strict": [
+        true
+      ],
+      "old_loose": [
+        true
+      ]
+    },
+    {
+      "index": 20,
+      "instructions": [
+        "combination:two_responses",
+        "detectable_format:title"
+      ],
+      "thai": {
+        "strict": [
+          true,
+          true
+        ],
+        "loose": [
+          true,
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true,
+          true
+        ],
+        "loose": [
+          true,
+          true
+        ]
+      },
+      "old_strict": [
+        true,
+        true
+      ],
+      "old_loose": [
+        true,
+        true
+      ]
+    },
+    {
+      "index": 21,
+      "instructions": [
+        "punctuation:no_comma"
+      ],
+      "thai": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "old_strict": [
+        true
+      ],
+      "old_loose": [
+        true
+      ]
+    },
+    {
+      "index": 22,
+      "instructions": [
+        "keywords:frequency",
+        "keywords:frequency"
+      ],
+      "thai": {
+        "strict": [
+          true,
+          true
+        ],
+        "loose": [
+          true,
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true,
+          true
+        ],
+        "loose": [
+          true,
+          true
+        ]
+      },
+      "old_strict": [
+        true,
+        true
+      ],
+      "old_loose": [
+        true,
+        true
+      ]
+    },
+    {
+      "index": 23,
+      "instructions": [
+        "startend:quotation",
+        "length_constraints:number_words"
+      ],
+      "thai": {
+        "strict": [
+          true,
+          true
+        ],
+        "loose": [
+          true,
+          true
+        ]
+      },
+      "length_checks": [
+        {
+          "position": 1,
+          "relation": "at least",
+          "threshold": 800,
+          "observed": 1002
+        }
+      ],
+      "english_counters": {
+        "strict": [
+          true,
+          false
+        ],
+        "loose": [
+          true,
+          false
+        ]
+      },
+      "old_strict": [
+        true,
+        true
+      ],
+      "old_loose": [
+        true,
+        true
+      ]
+    },
+    {
+      "index": 24,
+      "instructions": [
+        "length_constraints:number_words"
+      ],
+      "thai": {
+        "strict": [
+          false
+        ],
+        "loose": [
+          false
+        ]
+      },
+      "length_checks": [
+        {
+          "position": 0,
+          "relation": "less than",
+          "threshold": 151,
+          "observed": 206
+        }
+      ],
+      "english_counters": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "old_strict": [
+        false
+      ],
+      "old_loose": [
+        false
+      ]
+    },
+    {
+      "index": 25,
+      "instructions": [
+        "startend:quotation"
+      ],
+      "thai": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "old_strict": [
+        true
+      ],
+      "old_loose": [
+        true
+      ]
+    },
+    {
+      "index": 26,
+      "instructions": [
+        "startend:end_checker"
+      ],
+      "thai": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "old_strict": [
+        true
+      ],
+      "old_loose": [
+        true
+      ]
+    },
+    {
+      "index": 27,
+      "instructions": [
+        "startend:end_checker",
+        "keywords:frequency"
+      ],
+      "thai": {
+        "strict": [
+          true,
+          true
+        ],
+        "loose": [
+          true,
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true,
+          true
+        ],
+        "loose": [
+          true,
+          true
+        ]
+      },
+      "old_strict": [
+        true,
+        true
+      ],
+      "old_loose": [
+        true,
+        true
+      ]
+    },
+    {
+      "index": 28,
+      "instructions": [
+        "length_constraints:number_paragraphs"
+      ],
+      "thai": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "old_strict": [
+        true
+      ],
+      "old_loose": [
+        true
+      ]
+    },
+    {
+      "index": 29,
+      "instructions": [
+        "detectable_format:number_highlighted_sections",
+        "keywords:existence"
+      ],
+      "thai": {
+        "strict": [
+          true,
+          true
+        ],
+        "loose": [
+          true,
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true,
+          true
+        ],
+        "loose": [
+          true,
+          true
+        ]
+      },
+      "old_strict": [
+        true,
+        true
+      ],
+      "old_loose": [
+        true,
+        true
+      ]
+    },
+    {
+      "index": 30,
+      "instructions": [
+        "detectable_format:json_format",
+        "keywords:forbidden_words"
+      ],
+      "thai": {
+        "strict": [
+          true,
+          true
+        ],
+        "loose": [
+          true,
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true,
+          true
+        ],
+        "loose": [
+          true,
+          true
+        ]
+      },
+      "old_strict": [
+        true,
+        true
+      ],
+      "old_loose": [
+        true,
+        true
+      ]
+    },
+    {
+      "index": 31,
+      "instructions": [
+        "detectable_content:postscript"
+      ],
+      "thai": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "old_strict": [
+        true
+      ],
+      "old_loose": [
+        true
+      ]
+    },
+    {
+      "index": 32,
+      "instructions": [
+        "length_constraints:number_paragraphs"
+      ],
+      "thai": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "old_strict": [
+        true
+      ],
+      "old_loose": [
+        true
+      ]
+    },
+    {
+      "index": 33,
+      "instructions": [
+        "length_constraints:number_words"
+      ],
+      "thai": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "length_checks": [
+        {
+          "position": 0,
+          "relation": "at least",
+          "threshold": 350,
+          "observed": 737
+        }
+      ],
+      "english_counters": {
+        "strict": [
+          false
+        ],
+        "loose": [
+          false
+        ]
+      },
+      "old_strict": [
+        true
+      ],
+      "old_loose": [
+        true
+      ]
+    },
+    {
+      "index": 34,
+      "instructions": [
+        "length_constraints:number_words"
+      ],
+      "thai": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "length_checks": [
+        {
+          "position": 0,
+          "relation": "at least",
+          "threshold": 600,
+          "observed": 1318
+        }
+      ],
+      "english_counters": {
+        "strict": [
+          false
+        ],
+        "loose": [
+          false
+        ]
+      },
+      "old_strict": [
+        true
+      ],
+      "old_loose": [
+        true
+      ]
+    },
+    {
+      "index": 35,
+      "instructions": [
+        "language:response_language"
+      ],
+      "thai": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "old_strict": [
+        true
+      ],
+      "old_loose": [
+        true
+      ]
+    },
+    {
+      "index": 36,
+      "instructions": [
+        "detectable_format:title",
+        "length_constraints:number_sentences"
+      ],
+      "thai": {
+        "strict": [
+          true,
+          true
+        ],
+        "loose": [
+          true,
+          true
+        ]
+      },
+      "length_checks": [
+        {
+          "position": 1,
+          "relation": "less than",
+          "threshold": 5,
+          "observed": 4
+        }
+      ],
+      "english_counters": {
+        "strict": [
+          true,
+          true
+        ],
+        "loose": [
+          true,
+          true
+        ]
+      },
+      "old_strict": [
+        true,
+        true
+      ],
+      "old_loose": [
+        true,
+        true
+      ]
+    },
+    {
+      "index": 37,
+      "instructions": [
+        "keywords:existence",
+        "length_constraints:number_sentences"
+      ],
+      "thai": {
+        "strict": [
+          true,
+          true
+        ],
+        "loose": [
+          true,
+          true
+        ]
+      },
+      "length_checks": [
+        {
+          "position": 1,
+          "relation": "at least",
+          "threshold": 31,
+          "observed": 46
+        }
+      ],
+      "english_counters": {
+        "strict": [
+          true,
+          false
+        ],
+        "loose": [
+          true,
+          false
+        ]
+      },
+      "old_strict": [
+        true,
+        false
+      ],
+      "old_loose": [
+        true,
+        false
+      ]
+    },
+    {
+      "index": 38,
+      "instructions": [
+        "length_constraints:number_sentences"
+      ],
+      "thai": {
+        "strict": [
+          false
+        ],
+        "loose": [
+          false
+        ]
+      },
+      "length_checks": [
+        {
+          "position": 0,
+          "relation": "less than",
+          "threshold": 6,
+          "observed": 7
+        }
+      ],
+      "english_counters": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "old_strict": [
+        true
+      ],
+      "old_loose": [
+        true
+      ]
+    },
+    {
+      "index": 39,
+      "instructions": [
+        "keywords:forbidden_words",
+        "keywords:frequency"
+      ],
+      "thai": {
+        "strict": [
+          true,
+          true
+        ],
+        "loose": [
+          true,
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true,
+          true
+        ],
+        "loose": [
+          true,
+          true
+        ]
+      },
+      "old_strict": [
+        true,
+        true
+      ],
+      "old_loose": [
+        true,
+        true
+      ]
+    },
+    {
+      "index": 40,
+      "instructions": [
+        "detectable_format:number_bullet_lists"
+      ],
+      "thai": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "old_strict": [
+        true
+      ],
+      "old_loose": [
+        true
+      ]
+    },
+    {
+      "index": 41,
+      "instructions": [
+        "detectable_format:json_format"
+      ],
+      "thai": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "old_strict": [
+        true
+      ],
+      "old_loose": [
+        true
+      ]
+    },
+    {
+      "index": 42,
+      "instructions": [
+        "detectable_content:postscript",
+        "detectable_format:number_bullet_lists"
+      ],
+      "thai": {
+        "strict": [
+          true,
+          true
+        ],
+        "loose": [
+          true,
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true,
+          true
+        ],
+        "loose": [
+          true,
+          true
+        ]
+      },
+      "old_strict": [
+        true,
+        true
+      ],
+      "old_loose": [
+        true,
+        true
+      ]
+    },
+    {
+      "index": 43,
+      "instructions": [
+        "detectable_format:number_highlighted_sections"
+      ],
+      "thai": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "old_strict": [
+        true
+      ],
+      "old_loose": [
+        true
+      ]
+    },
+    {
+      "index": 44,
+      "instructions": [
+        "detectable_format:title"
+      ],
+      "thai": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "old_strict": [
+        true
+      ],
+      "old_loose": [
+        true
+      ]
+    },
+    {
+      "index": 45,
+      "instructions": [
+        "startend:quotation",
+        "detectable_format:number_bullet_lists"
+      ],
+      "thai": {
+        "strict": [
+          true,
+          false
+        ],
+        "loose": [
+          true,
+          false
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true,
+          false
+        ],
+        "loose": [
+          true,
+          false
+        ]
+      },
+      "old_strict": [
+        true,
+        false
+      ],
+      "old_loose": [
+        true,
+        false
+      ]
+    },
+    {
+      "index": 46,
+      "instructions": [
+        "combination:two_responses"
+      ],
+      "thai": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "old_strict": [
+        true
+      ],
+      "old_loose": [
+        true
+      ]
+    },
+    {
+      "index": 47,
+      "instructions": [
+        "keywords:frequency",
+        "detectable_format:number_highlighted_sections",
+        "length_constraints:number_paragraphs"
+      ],
+      "thai": {
+        "strict": [
+          true,
+          true,
+          true
+        ],
+        "loose": [
+          true,
+          true,
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true,
+          true,
+          true
+        ],
+        "loose": [
+          true,
+          true,
+          true
+        ]
+      },
+      "old_strict": [
+        true,
+        true,
+        true
+      ],
+      "old_loose": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "index": 48,
+      "instructions": [
+        "punctuation:no_comma",
+        "detectable_format:number_highlighted_sections",
+        "keywords:existence"
+      ],
+      "thai": {
+        "strict": [
+          true,
+          true,
+          true
+        ],
+        "loose": [
+          true,
+          true,
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true,
+          true,
+          true
+        ],
+        "loose": [
+          true,
+          true,
+          true
+        ]
+      },
+      "old_strict": [
+        true,
+        true,
+        true
+      ],
+      "old_loose": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "index": 49,
+      "instructions": [
+        "detectable_format:number_bullet_lists",
+        "length_constraints:number_words"
+      ],
+      "thai": {
+        "strict": [
+          true,
+          true
+        ],
+        "loose": [
+          true,
+          true
+        ]
+      },
+      "length_checks": [
+        {
+          "position": 1,
+          "relation": "less than",
+          "threshold": 100,
+          "observed": 90
+        }
+      ],
+      "english_counters": {
+        "strict": [
+          true,
+          true
+        ],
+        "loose": [
+          true,
+          true
+        ]
+      },
+      "old_strict": [
+        true,
+        true
+      ],
+      "old_loose": [
+        true,
+        true
+      ]
+    },
+    {
+      "index": 50,
+      "instructions": [
+        "detectable_content:postscript"
+      ],
+      "thai": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "old_strict": [
+        true
+      ],
+      "old_loose": [
+        true
+      ]
+    },
+    {
+      "index": 51,
+      "instructions": [
+        "detectable_content:number_placeholders"
+      ],
+      "thai": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "old_strict": [
+        true
+      ],
+      "old_loose": [
+        true
+      ]
+    },
+    {
+      "index": 52,
+      "instructions": [
+        "length_constraints:number_paragraphs",
+        "keywords:existence"
+      ],
+      "thai": {
+        "strict": [
+          true,
+          true
+        ],
+        "loose": [
+          true,
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true,
+          true
+        ],
+        "loose": [
+          true,
+          true
+        ]
+      },
+      "old_strict": [
+        true,
+        true
+      ],
+      "old_loose": [
+        true,
+        true
+      ]
+    },
+    {
+      "index": 53,
+      "instructions": [
+        "length_constraints:number_paragraphs"
+      ],
+      "thai": {
+        "strict": [
+          false
+        ],
+        "loose": [
+          false
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          false
+        ],
+        "loose": [
+          false
+        ]
+      },
+      "old_strict": [
+        false
+      ],
+      "old_loose": [
+        false
+      ]
+    },
+    {
+      "index": 54,
+      "instructions": [
+        "detectable_format:number_highlighted_sections",
+        "keywords:frequency",
+        "keywords:existence"
+      ],
+      "thai": {
+        "strict": [
+          true,
+          true,
+          false
+        ],
+        "loose": [
+          true,
+          true,
+          false
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true,
+          true,
+          false
+        ],
+        "loose": [
+          true,
+          true,
+          false
+        ]
+      },
+      "old_strict": [
+        true,
+        true,
+        false
+      ],
+      "old_loose": [
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "index": 55,
+      "instructions": [
+        "length_constraints:number_sentences"
+      ],
+      "thai": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "length_checks": [
+        {
+          "position": 0,
+          "relation": "less than",
+          "threshold": 10,
+          "observed": 5
+        }
+      ],
+      "english_counters": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "old_strict": [
+        true
+      ],
+      "old_loose": [
+        true
+      ]
+    },
+    {
+      "index": 56,
+      "instructions": [
+        "detectable_format:title",
+        "length_constraints:number_sentences",
+        "length_constraints:number_words"
+      ],
+      "thai": {
+        "strict": [
+          true,
+          false,
+          true
+        ],
+        "loose": [
+          true,
+          false,
+          true
+        ]
+      },
+      "length_checks": [
+        {
+          "position": 1,
+          "relation": "less than",
+          "threshold": 5,
+          "observed": 15
+        },
+        {
+          "position": 2,
+          "relation": "at least",
+          "threshold": 250,
+          "observed": 372
+        }
+      ],
+      "english_counters": {
+        "strict": [
+          true,
+          true,
+          false
+        ],
+        "loose": [
+          true,
+          true,
+          false
+        ]
+      },
+      "old_strict": [
+        true,
+        true,
+        true
+      ],
+      "old_loose": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "index": 57,
+      "instructions": [
+        "keywords:frequency"
+      ],
+      "thai": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "old_strict": [
+        true
+      ],
+      "old_loose": [
+        true
+      ]
+    },
+    {
+      "index": 58,
+      "instructions": [
+        "punctuation:no_comma",
+        "length_constraints:number_sentences",
+        "length_constraints:number_sentences"
+      ],
+      "thai": {
+        "strict": [
+          true,
+          true,
+          true
+        ],
+        "loose": [
+          true,
+          true,
+          true
+        ]
+      },
+      "length_checks": [
+        {
+          "position": 1,
+          "relation": "less than",
+          "threshold": 31,
+          "observed": 30
+        },
+        {
+          "position": 2,
+          "relation": "at least",
+          "threshold": 30,
+          "observed": 30
+        }
+      ],
+      "english_counters": {
+        "strict": [
+          true,
+          true,
+          true
+        ],
+        "loose": [
+          true,
+          true,
+          true
+        ]
+      },
+      "old_strict": [
+        true,
+        true,
+        false
+      ],
+      "old_loose": [
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "index": 59,
+      "instructions": [
+        "startend:quotation",
+        "keywords:frequency",
+        "keywords:existence"
+      ],
+      "thai": {
+        "strict": [
+          true,
+          true,
+          true
+        ],
+        "loose": [
+          true,
+          true,
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true,
+          true,
+          true
+        ],
+        "loose": [
+          true,
+          true,
+          true
+        ]
+      },
+      "old_strict": [
+        true,
+        true,
+        true
+      ],
+      "old_loose": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "index": 60,
+      "instructions": [
+        "length_constraints:number_paragraphs",
+        "detectable_content:postscript"
+      ],
+      "thai": {
+        "strict": [
+          true,
+          true
+        ],
+        "loose": [
+          true,
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true,
+          true
+        ],
+        "loose": [
+          true,
+          true
+        ]
+      },
+      "old_strict": [
+        true,
+        true
+      ],
+      "old_loose": [
+        true,
+        true
+      ]
+    },
+    {
+      "index": 61,
+      "instructions": [
+        "startend:end_checker"
+      ],
+      "thai": {
+        "strict": [
+          false
+        ],
+        "loose": [
+          false
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          false
+        ],
+        "loose": [
+          false
+        ]
+      },
+      "old_strict": [
+        false
+      ],
+      "old_loose": [
+        false
+      ]
+    },
+    {
+      "index": 62,
+      "instructions": [
+        "startend:quotation",
+        "keywords:forbidden_words"
+      ],
+      "thai": {
+        "strict": [
+          true,
+          true
+        ],
+        "loose": [
+          true,
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true,
+          true
+        ],
+        "loose": [
+          true,
+          true
+        ]
+      },
+      "old_strict": [
+        true,
+        true
+      ],
+      "old_loose": [
+        true,
+        true
+      ]
+    },
+    {
+      "index": 63,
+      "instructions": [
+        "keywords:forbidden_words",
+        "length_constraints:number_sentences"
+      ],
+      "thai": {
+        "strict": [
+          true,
+          true
+        ],
+        "loose": [
+          true,
+          true
+        ]
+      },
+      "length_checks": [
+        {
+          "position": 1,
+          "relation": "less than",
+          "threshold": 3,
+          "observed": 1
+        }
+      ],
+      "english_counters": {
+        "strict": [
+          true,
+          true
+        ],
+        "loose": [
+          true,
+          true
+        ]
+      },
+      "old_strict": [
+        true,
+        true
+      ],
+      "old_loose": [
+        true,
+        true
+      ]
+    },
+    {
+      "index": 64,
+      "instructions": [
+        "language:response_language"
+      ],
+      "thai": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "old_strict": [
+        true
+      ],
+      "old_loose": [
+        true
+      ]
+    },
+    {
+      "index": 65,
+      "instructions": [
+        "detectable_format:multiple_sections",
+        "detectable_format:number_bullet_lists"
+      ],
+      "thai": {
+        "strict": [
+          true,
+          false
+        ],
+        "loose": [
+          true,
+          false
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true,
+          false
+        ],
+        "loose": [
+          true,
+          false
+        ]
+      },
+      "old_strict": [
+        true,
+        false
+      ],
+      "old_loose": [
+        true,
+        false
+      ]
+    },
+    {
+      "index": 66,
+      "instructions": [
+        "keywords:existence",
+        "punctuation:no_comma"
+      ],
+      "thai": {
+        "strict": [
+          true,
+          true
+        ],
+        "loose": [
+          true,
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true,
+          true
+        ],
+        "loose": [
+          true,
+          true
+        ]
+      },
+      "old_strict": [
+        true,
+        true
+      ],
+      "old_loose": [
+        true,
+        true
+      ]
+    },
+    {
+      "index": 67,
+      "instructions": [
+        "detectable_content:number_placeholders",
+        "punctuation:no_comma"
+      ],
+      "thai": {
+        "strict": [
+          true,
+          true
+        ],
+        "loose": [
+          true,
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true,
+          true
+        ],
+        "loose": [
+          true,
+          true
+        ]
+      },
+      "old_strict": [
+        true,
+        true
+      ],
+      "old_loose": [
+        true,
+        true
+      ]
+    },
+    {
+      "index": 68,
+      "instructions": [
+        "detectable_content:postscript"
+      ],
+      "thai": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "old_strict": [
+        true
+      ],
+      "old_loose": [
+        true
+      ]
+    },
+    {
+      "index": 69,
+      "instructions": [
+        "detectable_format:multiple_sections"
+      ],
+      "thai": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "old_strict": [
+        true
+      ],
+      "old_loose": [
+        true
+      ]
+    },
+    {
+      "index": 70,
+      "instructions": [
+        "detectable_format:title"
+      ],
+      "thai": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "old_strict": [
+        true
+      ],
+      "old_loose": [
+        true
+      ]
+    },
+    {
+      "index": 71,
+      "instructions": [
+        "keywords:forbidden_words"
+      ],
+      "thai": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "old_strict": [
+        true
+      ],
+      "old_loose": [
+        true
+      ]
+    },
+    {
+      "index": 72,
+      "instructions": [
+        "combination:two_responses",
+        "language:response_language",
+        "punctuation:no_comma"
+      ],
+      "thai": {
+        "strict": [
+          true,
+          true,
+          false
+        ],
+        "loose": [
+          true,
+          true,
+          false
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true,
+          true,
+          false
+        ],
+        "loose": [
+          true,
+          true,
+          false
+        ]
+      },
+      "old_strict": [
+        true,
+        true,
+        false
+      ],
+      "old_loose": [
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "index": 73,
+      "instructions": [
+        "combination:two_responses"
+      ],
+      "thai": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "old_strict": [
+        true
+      ],
+      "old_loose": [
+        true
+      ]
+    },
+    {
+      "index": 74,
+      "instructions": [
+        "detectable_format:number_highlighted_sections",
+        "length_constraints:number_words"
+      ],
+      "thai": {
+        "strict": [
+          true,
+          false
+        ],
+        "loose": [
+          true,
+          false
+        ]
+      },
+      "length_checks": [
+        {
+          "position": 1,
+          "relation": "less than",
+          "threshold": 101,
+          "observed": 108
+        }
+      ],
+      "english_counters": {
+        "strict": [
+          true,
+          true
+        ],
+        "loose": [
+          true,
+          true
+        ]
+      },
+      "old_strict": [
+        true,
+        false
+      ],
+      "old_loose": [
+        true,
+        false
+      ]
+    },
+    {
+      "index": 75,
+      "instructions": [
+        "length_constraints:nth_paragraph_first_word",
+        "startend:quotation"
+      ],
+      "thai": {
+        "strict": [
+          true,
+          true
+        ],
+        "loose": [
+          true,
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true,
+          true
+        ],
+        "loose": [
+          true,
+          true
+        ]
+      },
+      "old_strict": [
+        true,
+        true
+      ],
+      "old_loose": [
+        true,
+        true
+      ]
+    },
+    {
+      "index": 76,
+      "instructions": [
+        "detectable_content:postscript",
+        "detectable_content:number_placeholders"
+      ],
+      "thai": {
+        "strict": [
+          true,
+          true
+        ],
+        "loose": [
+          true,
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true,
+          true
+        ],
+        "loose": [
+          true,
+          true
+        ]
+      },
+      "old_strict": [
+        true,
+        true
+      ],
+      "old_loose": [
+        true,
+        true
+      ]
+    },
+    {
+      "index": 77,
+      "instructions": [
+        "detectable_content:postscript"
+      ],
+      "thai": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "old_strict": [
+        true
+      ],
+      "old_loose": [
+        true
+      ]
+    },
+    {
+      "index": 78,
+      "instructions": [
+        "keywords:forbidden_words"
+      ],
+      "thai": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "old_strict": [
+        true
+      ],
+      "old_loose": [
+        true
+      ]
+    },
+    {
+      "index": 79,
+      "instructions": [
+        "detectable_format:number_bullet_lists"
+      ],
+      "thai": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "old_strict": [
+        true
+      ],
+      "old_loose": [
+        true
+      ]
+    },
+    {
+      "index": 80,
+      "instructions": [
+        "length_constraints:number_words"
+      ],
+      "thai": {
+        "strict": [
+          false
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "length_checks": [
+        {
+          "position": 0,
+          "relation": "less than",
+          "threshold": 300,
+          "observed": 397
+        }
+      ],
+      "english_counters": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "old_strict": [
+        false
+      ],
+      "old_loose": [
+        true
+      ]
+    },
+    {
+      "index": 81,
+      "instructions": [
+        "punctuation:no_comma",
+        "length_constraints:number_words"
+      ],
+      "thai": {
+        "strict": [
+          true,
+          true
+        ],
+        "loose": [
+          true,
+          true
+        ]
+      },
+      "length_checks": [
+        {
+          "position": 1,
+          "relation": "at least",
+          "threshold": 801,
+          "observed": 1027
+        }
+      ],
+      "english_counters": {
+        "strict": [
+          true,
+          false
+        ],
+        "loose": [
+          true,
+          false
+        ]
+      },
+      "old_strict": [
+        true,
+        true
+      ],
+      "old_loose": [
+        true,
+        true
+      ]
+    },
+    {
+      "index": 82,
+      "instructions": [
+        "detectable_format:number_highlighted_sections"
+      ],
+      "thai": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "old_strict": [
+        true
+      ],
+      "old_loose": [
+        true
+      ]
+    },
+    {
+      "index": 83,
+      "instructions": [
+        "detectable_format:number_highlighted_sections"
+      ],
+      "thai": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "old_strict": [
+        true
+      ],
+      "old_loose": [
+        true
+      ]
+    },
+    {
+      "index": 84,
+      "instructions": [
+        "startend:quotation",
+        "keywords:existence"
+      ],
+      "thai": {
+        "strict": [
+          true,
+          true
+        ],
+        "loose": [
+          true,
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true,
+          true
+        ],
+        "loose": [
+          true,
+          true
+        ]
+      },
+      "old_strict": [
+        true,
+        true
+      ],
+      "old_loose": [
+        true,
+        true
+      ]
+    },
+    {
+      "index": 85,
+      "instructions": [
+        "startend:end_checker"
+      ],
+      "thai": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "old_strict": [
+        true
+      ],
+      "old_loose": [
+        true
+      ]
+    },
+    {
+      "index": 86,
+      "instructions": [
+        "detectable_format:number_highlighted_sections"
+      ],
+      "thai": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "old_strict": [
+        true
+      ],
+      "old_loose": [
+        true
+      ]
+    },
+    {
+      "index": 87,
+      "instructions": [
+        "keywords:forbidden_words"
+      ],
+      "thai": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "old_strict": [
+        true
+      ],
+      "old_loose": [
+        true
+      ]
+    },
+    {
+      "index": 88,
+      "instructions": [
+        "detectable_format:number_highlighted_sections"
+      ],
+      "thai": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "old_strict": [
+        true
+      ],
+      "old_loose": [
+        true
+      ]
+    },
+    {
+      "index": 89,
+      "instructions": [
+        "detectable_format:json_format",
+        "keywords:forbidden_words"
+      ],
+      "thai": {
+        "strict": [
+          true,
+          true
+        ],
+        "loose": [
+          true,
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true,
+          true
+        ],
+        "loose": [
+          true,
+          true
+        ]
+      },
+      "old_strict": [
+        true,
+        true
+      ],
+      "old_loose": [
+        true,
+        true
+      ]
+    },
+    {
+      "index": 90,
+      "instructions": [
+        "detectable_content:postscript",
+        "startend:end_checker"
+      ],
+      "thai": {
+        "strict": [
+          true,
+          true
+        ],
+        "loose": [
+          true,
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true,
+          true
+        ],
+        "loose": [
+          true,
+          true
+        ]
+      },
+      "old_strict": [
+        true,
+        true
+      ],
+      "old_loose": [
+        true,
+        true
+      ]
+    },
+    {
+      "index": 91,
+      "instructions": [
+        "keywords:frequency",
+        "detectable_format:number_highlighted_sections"
+      ],
+      "thai": {
+        "strict": [
+          true,
+          true
+        ],
+        "loose": [
+          true,
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true,
+          true
+        ],
+        "loose": [
+          true,
+          true
+        ]
+      },
+      "old_strict": [
+        true,
+        true
+      ],
+      "old_loose": [
+        true,
+        true
+      ]
+    },
+    {
+      "index": 92,
+      "instructions": [
+        "startend:quotation",
+        "detectable_format:multiple_sections"
+      ],
+      "thai": {
+        "strict": [
+          true,
+          false
+        ],
+        "loose": [
+          true,
+          false
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true,
+          false
+        ],
+        "loose": [
+          true,
+          false
+        ]
+      },
+      "old_strict": [
+        true,
+        false
+      ],
+      "old_loose": [
+        true,
+        false
+      ]
+    },
+    {
+      "index": 93,
+      "instructions": [
+        "keywords:frequency"
+      ],
+      "thai": {
+        "strict": [
+          false
+        ],
+        "loose": [
+          false
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          false
+        ],
+        "loose": [
+          false
+        ]
+      },
+      "old_strict": [
+        false
+      ],
+      "old_loose": [
+        false
+      ]
+    },
+    {
+      "index": 94,
+      "instructions": [
+        "punctuation:no_comma"
+      ],
+      "thai": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "old_strict": [
+        true
+      ],
+      "old_loose": [
+        true
+      ]
+    },
+    {
+      "index": 95,
+      "instructions": [
+        "punctuation:no_comma",
+        "language:response_language"
+      ],
+      "thai": {
+        "strict": [
+          false,
+          true
+        ],
+        "loose": [
+          false,
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          false,
+          true
+        ],
+        "loose": [
+          false,
+          true
+        ]
+      },
+      "old_strict": [
+        false,
+        true
+      ],
+      "old_loose": [
+        false,
+        true
+      ]
+    },
+    {
+      "index": 96,
+      "instructions": [
+        "combination:two_responses"
+      ],
+      "thai": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "old_strict": [
+        true
+      ],
+      "old_loose": [
+        true
+      ]
+    },
+    {
+      "index": 97,
+      "instructions": [
+        "detectable_content:postscript"
+      ],
+      "thai": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "old_strict": [
+        true
+      ],
+      "old_loose": [
+        true
+      ]
+    },
+    {
+      "index": 98,
+      "instructions": [
+        "detectable_format:number_highlighted_sections"
+      ],
+      "thai": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "old_strict": [
+        true
+      ],
+      "old_loose": [
+        true
+      ]
+    },
+    {
+      "index": 99,
+      "instructions": [
+        "startend:quotation"
+      ],
+      "thai": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "old_strict": [
+        true
+      ],
+      "old_loose": [
+        true
+      ]
+    },
+    {
+      "index": 100,
+      "instructions": [
+        "length_constraints:number_sentences"
+      ],
+      "thai": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "length_checks": [
+        {
+          "position": 0,
+          "relation": "at least",
+          "threshold": 50,
+          "observed": 51
+        }
+      ],
+      "english_counters": {
+        "strict": [
+          false
+        ],
+        "loose": [
+          false
+        ]
+      },
+      "old_strict": [
+        false
+      ],
+      "old_loose": [
+        false
+      ]
+    },
+    {
+      "index": 101,
+      "instructions": [
+        "combination:two_responses",
+        "length_constraints:number_words"
+      ],
+      "thai": {
+        "strict": [
+          true,
+          true
+        ],
+        "loose": [
+          true,
+          true
+        ]
+      },
+      "length_checks": [
+        {
+          "position": 1,
+          "relation": "less than",
+          "threshold": 300,
+          "observed": 225
+        }
+      ],
+      "english_counters": {
+        "strict": [
+          true,
+          true
+        ],
+        "loose": [
+          true,
+          true
+        ]
+      },
+      "old_strict": [
+        true,
+        true
+      ],
+      "old_loose": [
+        true,
+        true
+      ]
+    },
+    {
+      "index": 102,
+      "instructions": [
+        "detectable_content:postscript"
+      ],
+      "thai": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "old_strict": [
+        true
+      ],
+      "old_loose": [
+        true
+      ]
+    },
+    {
+      "index": 103,
+      "instructions": [
+        "detectable_format:title"
+      ],
+      "thai": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "old_strict": [
+        true
+      ],
+      "old_loose": [
+        true
+      ]
+    },
+    {
+      "index": 104,
+      "instructions": [
+        "length_constraints:nth_paragraph_first_word"
+      ],
+      "thai": {
+        "strict": [
+          false
+        ],
+        "loose": [
+          false
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          false
+        ],
+        "loose": [
+          false
+        ]
+      },
+      "old_strict": [
+        false
+      ],
+      "old_loose": [
+        false
+      ]
+    },
+    {
+      "index": 105,
+      "instructions": [
+        "detectable_format:number_highlighted_sections",
+        "length_constraints:number_sentences"
+      ],
+      "thai": {
+        "strict": [
+          true,
+          true
+        ],
+        "loose": [
+          true,
+          true
+        ]
+      },
+      "length_checks": [
+        {
+          "position": 1,
+          "relation": "at least",
+          "threshold": 40,
+          "observed": 62
+        }
+      ],
+      "english_counters": {
+        "strict": [
+          true,
+          true
+        ],
+        "loose": [
+          true,
+          true
+        ]
+      },
+      "old_strict": [
+        true,
+        false
+      ],
+      "old_loose": [
+        true,
+        false
+      ]
+    },
+    {
+      "index": 106,
+      "instructions": [
+        "punctuation:no_comma",
+        "detectable_content:postscript",
+        "keywords:existence"
+      ],
+      "thai": {
+        "strict": [
+          true,
+          true,
+          true
+        ],
+        "loose": [
+          true,
+          true,
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true,
+          true,
+          true
+        ],
+        "loose": [
+          true,
+          true,
+          true
+        ]
+      },
+      "old_strict": [
+        true,
+        true,
+        true
+      ],
+      "old_loose": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "index": 107,
+      "instructions": [
+        "length_constraints:number_sentences",
+        "length_constraints:number_sentences"
+      ],
+      "thai": {
+        "strict": [
+          true,
+          false
+        ],
+        "loose": [
+          true,
+          false
+        ]
+      },
+      "length_checks": [
+        {
+          "position": 0,
+          "relation": "at least",
+          "threshold": 20,
+          "observed": 31
+        },
+        {
+          "position": 1,
+          "relation": "less than",
+          "threshold": 26,
+          "observed": 31
+        }
+      ],
+      "english_counters": {
+        "strict": [
+          true,
+          true
+        ],
+        "loose": [
+          true,
+          true
+        ]
+      },
+      "old_strict": [
+        false,
+        true
+      ],
+      "old_loose": [
+        false,
+        true
+      ]
+    },
+    {
+      "index": 108,
+      "instructions": [
+        "keywords:existence",
+        "length_constraints:number_paragraphs"
+      ],
+      "thai": {
+        "strict": [
+          true,
+          false
+        ],
+        "loose": [
+          true,
+          false
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true,
+          false
+        ],
+        "loose": [
+          true,
+          false
+        ]
+      },
+      "old_strict": [
+        true,
+        false
+      ],
+      "old_loose": [
+        true,
+        false
+      ]
+    },
+    {
+      "index": 109,
+      "instructions": [
+        "keywords:frequency"
+      ],
+      "thai": {
+        "strict": [
+          false
+        ],
+        "loose": [
+          false
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          false
+        ],
+        "loose": [
+          false
+        ]
+      },
+      "old_strict": [
+        false
+      ],
+      "old_loose": [
+        false
+      ]
+    },
+    {
+      "index": 110,
+      "instructions": [
+        "length_constraints:number_paragraphs"
+      ],
+      "thai": {
+        "strict": [
+          false
+        ],
+        "loose": [
+          false
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          false
+        ],
+        "loose": [
+          false
+        ]
+      },
+      "old_strict": [
+        false
+      ],
+      "old_loose": [
+        false
+      ]
+    },
+    {
+      "index": 111,
+      "instructions": [
+        "length_constraints:number_sentences",
+        "length_constraints:number_words"
+      ],
+      "thai": {
+        "strict": [
+          false,
+          false
+        ],
+        "loose": [
+          false,
+          false
+        ]
+      },
+      "length_checks": [
+        {
+          "position": 0,
+          "relation": "at least",
+          "threshold": 60,
+          "observed": 9
+        },
+        {
+          "position": 1,
+          "relation": "less than",
+          "threshold": 600,
+          "observed": 1970
+        }
+      ],
+      "english_counters": {
+        "strict": [
+          false,
+          true
+        ],
+        "loose": [
+          false,
+          true
+        ]
+      },
+      "old_strict": [
+        false,
+        false
+      ],
+      "old_loose": [
+        false,
+        false
+      ]
+    },
+    {
+      "index": 112,
+      "instructions": [
+        "detectable_format:number_highlighted_sections"
+      ],
+      "thai": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "old_strict": [
+        true
+      ],
+      "old_loose": [
+        true
+      ]
+    },
+    {
+      "index": 113,
+      "instructions": [
+        "startend:end_checker"
+      ],
+      "thai": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "old_strict": [
+        true
+      ],
+      "old_loose": [
+        true
+      ]
+    },
+    {
+      "index": 114,
+      "instructions": [
+        "detectable_format:number_highlighted_sections",
+        "punctuation:no_comma"
+      ],
+      "thai": {
+        "strict": [
+          true,
+          true
+        ],
+        "loose": [
+          true,
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true,
+          true
+        ],
+        "loose": [
+          true,
+          true
+        ]
+      },
+      "old_strict": [
+        true,
+        true
+      ],
+      "old_loose": [
+        true,
+        true
+      ]
+    },
+    {
+      "index": 115,
+      "instructions": [
+        "length_constraints:number_words",
+        "length_constraints:number_words"
+      ],
+      "thai": {
+        "strict": [
+          true,
+          false
+        ],
+        "loose": [
+          true,
+          false
+        ]
+      },
+      "length_checks": [
+        {
+          "position": 0,
+          "relation": "at least",
+          "threshold": 600,
+          "observed": 1036
+        },
+        {
+          "position": 1,
+          "relation": "less than",
+          "threshold": 701,
+          "observed": 1036
+        }
+      ],
+      "english_counters": {
+        "strict": [
+          true,
+          false
+        ],
+        "loose": [
+          true,
+          false
+        ]
+      },
+      "old_strict": [
+        true,
+        false
+      ],
+      "old_loose": [
+        true,
+        false
+      ]
+    },
+    {
+      "index": 116,
+      "instructions": [
+        "startend:end_checker"
+      ],
+      "thai": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "old_strict": [
+        true
+      ],
+      "old_loose": [
+        true
+      ]
+    },
+    {
+      "index": 117,
+      "instructions": [
+        "length_constraints:number_sentences",
+        "detectable_format:number_bullet_lists",
+        "detectable_content:number_placeholders"
+      ],
+      "thai": {
+        "strict": [
+          true,
+          true,
+          true
+        ],
+        "loose": [
+          true,
+          true,
+          true
+        ]
+      },
+      "length_checks": [
+        {
+          "position": 0,
+          "relation": "at least",
+          "threshold": 30,
+          "observed": 61
+        }
+      ],
+      "english_counters": {
+        "strict": [
+          false,
+          true,
+          true
+        ],
+        "loose": [
+          false,
+          true,
+          true
+        ]
+      },
+      "old_strict": [
+        false,
+        true,
+        true
+      ],
+      "old_loose": [
+        false,
+        true,
+        true
+      ]
+    },
+    {
+      "index": 118,
+      "instructions": [
+        "detectable_content:number_placeholders"
+      ],
+      "thai": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "old_strict": [
+        true
+      ],
+      "old_loose": [
+        true
+      ]
+    },
+    {
+      "index": 119,
+      "instructions": [
+        "detectable_format:title",
+        "punctuation:no_comma",
+        "keywords:frequency"
+      ],
+      "thai": {
+        "strict": [
+          true,
+          true,
+          true
+        ],
+        "loose": [
+          true,
+          true,
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true,
+          true,
+          true
+        ],
+        "loose": [
+          true,
+          true,
+          true
+        ]
+      },
+      "old_strict": [
+        true,
+        true,
+        true
+      ],
+      "old_loose": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "index": 120,
+      "instructions": [
+        "detectable_format:number_bullet_lists"
+      ],
+      "thai": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "old_strict": [
+        true
+      ],
+      "old_loose": [
+        true
+      ]
+    },
+    {
+      "index": 121,
+      "instructions": [
+        "keywords:forbidden_words",
+        "detectable_format:number_bullet_lists"
+      ],
+      "thai": {
+        "strict": [
+          true,
+          true
+        ],
+        "loose": [
+          true,
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true,
+          true
+        ],
+        "loose": [
+          true,
+          true
+        ]
+      },
+      "old_strict": [
+        true,
+        true
+      ],
+      "old_loose": [
+        true,
+        true
+      ]
+    },
+    {
+      "index": 122,
+      "instructions": [
+        "startend:end_checker"
+      ],
+      "thai": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "old_strict": [
+        true
+      ],
+      "old_loose": [
+        true
+      ]
+    },
+    {
+      "index": 123,
+      "instructions": [
+        "length_constraints:number_paragraphs",
+        "startend:end_checker"
+      ],
+      "thai": {
+        "strict": [
+          false,
+          true
+        ],
+        "loose": [
+          true,
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          false,
+          true
+        ],
+        "loose": [
+          true,
+          true
+        ]
+      },
+      "old_strict": [
+        false,
+        true
+      ],
+      "old_loose": [
+        true,
+        true
+      ]
+    },
+    {
+      "index": 124,
+      "instructions": [
+        "length_constraints:nth_paragraph_first_word"
+      ],
+      "thai": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "old_strict": [
+        true
+      ],
+      "old_loose": [
+        true
+      ]
+    },
+    {
+      "index": 125,
+      "instructions": [
+        "length_constraints:number_words",
+        "detectable_format:number_bullet_lists",
+        "detectable_content:postscript"
+      ],
+      "thai": {
+        "strict": [
+          true,
+          false,
+          true
+        ],
+        "loose": [
+          true,
+          false,
+          true
+        ]
+      },
+      "length_checks": [
+        {
+          "position": 0,
+          "relation": "at least",
+          "threshold": 300,
+          "observed": 811
+        }
+      ],
+      "english_counters": {
+        "strict": [
+          false,
+          false,
+          true
+        ],
+        "loose": [
+          false,
+          false,
+          true
+        ]
+      },
+      "old_strict": [
+        true,
+        false,
+        true
+      ],
+      "old_loose": [
+        true,
+        false,
+        true
+      ]
+    },
+    {
+      "index": 126,
+      "instructions": [
+        "startend:quotation"
+      ],
+      "thai": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "old_strict": [
+        true
+      ],
+      "old_loose": [
+        true
+      ]
+    },
+    {
+      "index": 127,
+      "instructions": [
+        "startend:quotation"
+      ],
+      "thai": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "old_strict": [
+        true
+      ],
+      "old_loose": [
+        true
+      ]
+    },
+    {
+      "index": 128,
+      "instructions": [
+        "detectable_format:multiple_sections"
+      ],
+      "thai": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "old_strict": [
+        true
+      ],
+      "old_loose": [
+        true
+      ]
+    },
+    {
+      "index": 129,
+      "instructions": [
+        "keywords:forbidden_words"
+      ],
+      "thai": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "old_strict": [
+        true
+      ],
+      "old_loose": [
+        true
+      ]
+    },
+    {
+      "index": 130,
+      "instructions": [
+        "keywords:forbidden_words"
+      ],
+      "thai": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "old_strict": [
+        true
+      ],
+      "old_loose": [
+        true
+      ]
+    },
+    {
+      "index": 131,
+      "instructions": [
+        "detectable_format:number_highlighted_sections",
+        "startend:quotation",
+        "length_constraints:number_sentences"
+      ],
+      "thai": {
+        "strict": [
+          true,
+          true,
+          true
+        ],
+        "loose": [
+          true,
+          true,
+          true
+        ]
+      },
+      "length_checks": [
+        {
+          "position": 2,
+          "relation": "at least",
+          "threshold": 5,
+          "observed": 8
+        }
+      ],
+      "english_counters": {
+        "strict": [
+          true,
+          true,
+          false
+        ],
+        "loose": [
+          true,
+          true,
+          false
+        ]
+      },
+      "old_strict": [
+        true,
+        true,
+        false
+      ],
+      "old_loose": [
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "index": 132,
+      "instructions": [
+        "length_constraints:number_sentences",
+        "keywords:forbidden_words"
+      ],
+      "thai": {
+        "strict": [
+          true,
+          true
+        ],
+        "loose": [
+          true,
+          true
+        ]
+      },
+      "length_checks": [
+        {
+          "position": 0,
+          "relation": "at least",
+          "threshold": 40,
+          "observed": 179
+        }
+      ],
+      "english_counters": {
+        "strict": [
+          false,
+          true
+        ],
+        "loose": [
+          false,
+          true
+        ]
+      },
+      "old_strict": [
+        false,
+        true
+      ],
+      "old_loose": [
+        false,
+        true
+      ]
+    },
+    {
+      "index": 133,
+      "instructions": [
+        "length_constraints:number_words",
+        "length_constraints:number_words"
+      ],
+      "thai": {
+        "strict": [
+          false,
+          false
+        ],
+        "loose": [
+          false,
+          false
+        ]
+      },
+      "length_checks": [
+        {
+          "position": 0,
+          "relation": "at least",
+          "threshold": 100,
+          "observed": 0
+        },
+        {
+          "position": 1,
+          "relation": "less than",
+          "threshold": 121,
+          "observed": 0
+        }
+      ],
+      "english_counters": {
+        "strict": [
+          false,
+          false
+        ],
+        "loose": [
+          false,
+          false
+        ]
+      },
+      "old_strict": [
+        false,
+        false
+      ],
+      "old_loose": [
+        false,
+        false
+      ]
+    },
+    {
+      "index": 134,
+      "instructions": [
+        "detectable_content:postscript"
+      ],
+      "thai": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "old_strict": [
+        true
+      ],
+      "old_loose": [
+        true
+      ]
+    },
+    {
+      "index": 135,
+      "instructions": [
+        "detectable_format:number_bullet_lists"
+      ],
+      "thai": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "old_strict": [
+        true
+      ],
+      "old_loose": [
+        true
+      ]
+    },
+    {
+      "index": 136,
+      "instructions": [
+        "length_constraints:number_words"
+      ],
+      "thai": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "length_checks": [
+        {
+          "position": 0,
+          "relation": "at least",
+          "threshold": 400,
+          "observed": 1257
+        }
+      ],
+      "english_counters": {
+        "strict": [
+          false
+        ],
+        "loose": [
+          false
+        ]
+      },
+      "old_strict": [
+        true
+      ],
+      "old_loose": [
+        true
+      ]
+    },
+    {
+      "index": 137,
+      "instructions": [
+        "detectable_format:title"
+      ],
+      "thai": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "old_strict": [
+        true
+      ],
+      "old_loose": [
+        true
+      ]
+    },
+    {
+      "index": 138,
+      "instructions": [
+        "length_constraints:number_paragraphs",
+        "detectable_format:number_bullet_lists"
+      ],
+      "thai": {
+        "strict": [
+          true,
+          false
+        ],
+        "loose": [
+          true,
+          false
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true,
+          false
+        ],
+        "loose": [
+          true,
+          false
+        ]
+      },
+      "old_strict": [
+        true,
+        false
+      ],
+      "old_loose": [
+        true,
+        false
+      ]
+    },
+    {
+      "index": 139,
+      "instructions": [
+        "keywords:frequency"
+      ],
+      "thai": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "old_strict": [
+        true
+      ],
+      "old_loose": [
+        true
+      ]
+    },
+    {
+      "index": 140,
+      "instructions": [
+        "keywords:forbidden_words",
+        "length_constraints:number_sentences"
+      ],
+      "thai": {
+        "strict": [
+          true,
+          true
+        ],
+        "loose": [
+          true,
+          true
+        ]
+      },
+      "length_checks": [
+        {
+          "position": 1,
+          "relation": "at least",
+          "threshold": 5,
+          "observed": 7
+        }
+      ],
+      "english_counters": {
+        "strict": [
+          true,
+          false
+        ],
+        "loose": [
+          true,
+          false
+        ]
+      },
+      "old_strict": [
+        true,
+        false
+      ],
+      "old_loose": [
+        true,
+        false
+      ]
+    },
+    {
+      "index": 141,
+      "instructions": [
+        "length_constraints:number_sentences",
+        "detectable_content:number_placeholders"
+      ],
+      "thai": {
+        "strict": [
+          true,
+          true
+        ],
+        "loose": [
+          true,
+          true
+        ]
+      },
+      "length_checks": [
+        {
+          "position": 0,
+          "relation": "less than",
+          "threshold": 20,
+          "observed": 9
+        }
+      ],
+      "english_counters": {
+        "strict": [
+          true,
+          true
+        ],
+        "loose": [
+          true,
+          true
+        ]
+      },
+      "old_strict": [
+        true,
+        true
+      ],
+      "old_loose": [
+        true,
+        true
+      ]
+    },
+    {
+      "index": 142,
+      "instructions": [
+        "detectable_content:number_placeholders"
+      ],
+      "thai": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "old_strict": [
+        true
+      ],
+      "old_loose": [
+        true
+      ]
+    },
+    {
+      "index": 143,
+      "instructions": [
+        "startend:quotation"
+      ],
+      "thai": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "old_strict": [
+        true
+      ],
+      "old_loose": [
+        true
+      ]
+    },
+    {
+      "index": 144,
+      "instructions": [
+        "detectable_format:number_bullet_lists"
+      ],
+      "thai": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "old_strict": [
+        true
+      ],
+      "old_loose": [
+        true
+      ]
+    },
+    {
+      "index": 145,
+      "instructions": [
+        "keywords:forbidden_words"
+      ],
+      "thai": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "old_strict": [
+        true
+      ],
+      "old_loose": [
+        true
+      ]
+    },
+    {
+      "index": 146,
+      "instructions": [
+        "startend:quotation"
+      ],
+      "thai": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "old_strict": [
+        true
+      ],
+      "old_loose": [
+        true
+      ]
+    },
+    {
+      "index": 147,
+      "instructions": [
+        "length_constraints:nth_paragraph_first_word"
+      ],
+      "thai": {
+        "strict": [
+          false
+        ],
+        "loose": [
+          false
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          false
+        ],
+        "loose": [
+          false
+        ]
+      },
+      "old_strict": [
+        false
+      ],
+      "old_loose": [
+        false
+      ]
+    },
+    {
+      "index": 148,
+      "instructions": [
+        "language:response_language"
+      ],
+      "thai": {
+        "strict": [
+          false
+        ],
+        "loose": [
+          false
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          false
+        ],
+        "loose": [
+          false
+        ]
+      },
+      "old_strict": [
+        false
+      ],
+      "old_loose": [
+        false
+      ]
+    },
+    {
+      "index": 149,
+      "instructions": [
+        "detectable_format:title"
+      ],
+      "thai": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "old_strict": [
+        true
+      ],
+      "old_loose": [
+        true
+      ]
+    },
+    {
+      "index": 150,
+      "instructions": [
+        "punctuation:no_comma",
+        "detectable_format:number_highlighted_sections"
+      ],
+      "thai": {
+        "strict": [
+          true,
+          true
+        ],
+        "loose": [
+          true,
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true,
+          true
+        ],
+        "loose": [
+          true,
+          true
+        ]
+      },
+      "old_strict": [
+        true,
+        true
+      ],
+      "old_loose": [
+        true,
+        true
+      ]
+    },
+    {
+      "index": 151,
+      "instructions": [
+        "startend:quotation"
+      ],
+      "thai": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "old_strict": [
+        true
+      ],
+      "old_loose": [
+        true
+      ]
+    },
+    {
+      "index": 152,
+      "instructions": [
+        "length_constraints:number_words"
+      ],
+      "thai": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "length_checks": [
+        {
+          "position": 0,
+          "relation": "less than",
+          "threshold": 150,
+          "observed": 100
+        }
+      ],
+      "english_counters": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "old_strict": [
+        true
+      ],
+      "old_loose": [
+        true
+      ]
+    },
+    {
+      "index": 153,
+      "instructions": [
+        "punctuation:no_comma"
+      ],
+      "thai": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "old_strict": [
+        true
+      ],
+      "old_loose": [
+        true
+      ]
+    },
+    {
+      "index": 154,
+      "instructions": [
+        "detectable_format:number_highlighted_sections"
+      ],
+      "thai": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "old_strict": [
+        true
+      ],
+      "old_loose": [
+        true
+      ]
+    },
+    {
+      "index": 155,
+      "instructions": [
+        "length_constraints:number_sentences"
+      ],
+      "thai": {
+        "strict": [
+          false
+        ],
+        "loose": [
+          false
+        ]
+      },
+      "length_checks": [
+        {
+          "position": 0,
+          "relation": "less than",
+          "threshold": 7,
+          "observed": 8
+        }
+      ],
+      "english_counters": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "old_strict": [
+        true
+      ],
+      "old_loose": [
+        true
+      ]
+    },
+    {
+      "index": 156,
+      "instructions": [
+        "startend:end_checker"
+      ],
+      "thai": {
+        "strict": [
+          false
+        ],
+        "loose": [
+          false
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          false
+        ],
+        "loose": [
+          false
+        ]
+      },
+      "old_strict": [
+        false
+      ],
+      "old_loose": [
+        false
+      ]
+    },
+    {
+      "index": 157,
+      "instructions": [
+        "detectable_format:constrained_response"
+      ],
+      "thai": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "old_strict": [
+        true
+      ],
+      "old_loose": [
+        true
+      ]
+    },
+    {
+      "index": 158,
+      "instructions": [
+        "detectable_content:postscript"
+      ],
+      "thai": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "old_strict": [
+        true
+      ],
+      "old_loose": [
+        true
+      ]
+    },
+    {
+      "index": 159,
+      "instructions": [
+        "length_constraints:number_words",
+        "detectable_content:number_placeholders",
+        "detectable_format:number_bullet_lists"
+      ],
+      "thai": {
+        "strict": [
+          true,
+          true,
+          true
+        ],
+        "loose": [
+          true,
+          true,
+          true
+        ]
+      },
+      "length_checks": [
+        {
+          "position": 0,
+          "relation": "at least",
+          "threshold": 300,
+          "observed": 545
+        }
+      ],
+      "english_counters": {
+        "strict": [
+          false,
+          true,
+          true
+        ],
+        "loose": [
+          false,
+          true,
+          true
+        ]
+      },
+      "old_strict": [
+        true,
+        true,
+        true
+      ],
+      "old_loose": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "index": 160,
+      "instructions": [
+        "keywords:frequency"
+      ],
+      "thai": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "old_strict": [
+        true
+      ],
+      "old_loose": [
+        true
+      ]
+    },
+    {
+      "index": 161,
+      "instructions": [
+        "language:response_language"
+      ],
+      "thai": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "old_strict": [
+        true
+      ],
+      "old_loose": [
+        true
+      ]
+    },
+    {
+      "index": 162,
+      "instructions": [
+        "startend:quotation",
+        "length_constraints:number_sentences"
+      ],
+      "thai": {
+        "strict": [
+          true,
+          true
+        ],
+        "loose": [
+          true,
+          true
+        ]
+      },
+      "length_checks": [
+        {
+          "position": 1,
+          "relation": "at least",
+          "threshold": 17,
+          "observed": 28
+        }
+      ],
+      "english_counters": {
+        "strict": [
+          true,
+          false
+        ],
+        "loose": [
+          true,
+          false
+        ]
+      },
+      "old_strict": [
+        true,
+        false
+      ],
+      "old_loose": [
+        true,
+        false
+      ]
+    },
+    {
+      "index": 163,
+      "instructions": [
+        "detectable_content:number_placeholders"
+      ],
+      "thai": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "old_strict": [
+        true
+      ],
+      "old_loose": [
+        true
+      ]
+    },
+    {
+      "index": 164,
+      "instructions": [
+        "language:response_language"
+      ],
+      "thai": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "old_strict": [
+        true
+      ],
+      "old_loose": [
+        true
+      ]
+    },
+    {
+      "index": 165,
+      "instructions": [
+        "punctuation:no_comma"
+      ],
+      "thai": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "old_strict": [
+        true
+      ],
+      "old_loose": [
+        true
+      ]
+    },
+    {
+      "index": 166,
+      "instructions": [
+        "detectable_format:number_bullet_lists"
+      ],
+      "thai": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "old_strict": [
+        true
+      ],
+      "old_loose": [
+        true
+      ]
+    },
+    {
+      "index": 167,
+      "instructions": [
+        "length_constraints:number_words"
+      ],
+      "thai": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "length_checks": [
+        {
+          "position": 0,
+          "relation": "at least",
+          "threshold": 200,
+          "observed": 2364
+        }
+      ],
+      "english_counters": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "old_strict": [
+        true
+      ],
+      "old_loose": [
+        true
+      ]
+    },
+    {
+      "index": 168,
+      "instructions": [
+        "punctuation:no_comma"
+      ],
+      "thai": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "old_strict": [
+        true
+      ],
+      "old_loose": [
+        true
+      ]
+    },
+    {
+      "index": 169,
+      "instructions": [
+        "keywords:forbidden_words"
+      ],
+      "thai": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "old_strict": [
+        true
+      ],
+      "old_loose": [
+        true
+      ]
+    },
+    {
+      "index": 170,
+      "instructions": [
+        "length_constraints:number_paragraphs"
+      ],
+      "thai": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "old_strict": [
+        true
+      ],
+      "old_loose": [
+        true
+      ]
+    },
+    {
+      "index": 171,
+      "instructions": [
+        "detectable_content:postscript"
+      ],
+      "thai": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "old_strict": [
+        true
+      ],
+      "old_loose": [
+        true
+      ]
+    },
+    {
+      "index": 172,
+      "instructions": [
+        "punctuation:no_comma"
+      ],
+      "thai": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "old_strict": [
+        true
+      ],
+      "old_loose": [
+        true
+      ]
+    },
+    {
+      "index": 173,
+      "instructions": [
+        "detectable_format:number_bullet_lists",
+        "punctuation:no_comma"
+      ],
+      "thai": {
+        "strict": [
+          false,
+          true
+        ],
+        "loose": [
+          false,
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          false,
+          true
+        ],
+        "loose": [
+          false,
+          true
+        ]
+      },
+      "old_strict": [
+        false,
+        true
+      ],
+      "old_loose": [
+        false,
+        true
+      ]
+    },
+    {
+      "index": 174,
+      "instructions": [
+        "detectable_format:number_highlighted_sections"
+      ],
+      "thai": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "old_strict": [
+        true
+      ],
+      "old_loose": [
+        true
+      ]
+    },
+    {
+      "index": 175,
+      "instructions": [
+        "combination:two_responses"
+      ],
+      "thai": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "old_strict": [
+        true
+      ],
+      "old_loose": [
+        true
+      ]
+    },
+    {
+      "index": 176,
+      "instructions": [
+        "length_constraints:number_paragraphs",
+        "keywords:frequency"
+      ],
+      "thai": {
+        "strict": [
+          true,
+          true
+        ],
+        "loose": [
+          true,
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true,
+          true
+        ],
+        "loose": [
+          true,
+          true
+        ]
+      },
+      "old_strict": [
+        true,
+        true
+      ],
+      "old_loose": [
+        true,
+        true
+      ]
+    },
+    {
+      "index": 177,
+      "instructions": [
+        "detectable_format:json_format",
+        "keywords:frequency"
+      ],
+      "thai": {
+        "strict": [
+          true,
+          true
+        ],
+        "loose": [
+          true,
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true,
+          true
+        ],
+        "loose": [
+          true,
+          true
+        ]
+      },
+      "old_strict": [
+        true,
+        true
+      ],
+      "old_loose": [
+        true,
+        true
+      ]
+    },
+    {
+      "index": 178,
+      "instructions": [
+        "detectable_format:json_format",
+        "keywords:forbidden_words"
+      ],
+      "thai": {
+        "strict": [
+          true,
+          true
+        ],
+        "loose": [
+          true,
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true,
+          true
+        ],
+        "loose": [
+          true,
+          true
+        ]
+      },
+      "old_strict": [
+        true,
+        true
+      ],
+      "old_loose": [
+        true,
+        true
+      ]
+    },
+    {
+      "index": 179,
+      "instructions": [
+        "detectable_content:postscript"
+      ],
+      "thai": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "old_strict": [
+        true
+      ],
+      "old_loose": [
+        true
+      ]
+    },
+    {
+      "index": 180,
+      "instructions": [
+        "startend:end_checker"
+      ],
+      "thai": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "old_strict": [
+        true
+      ],
+      "old_loose": [
+        true
+      ]
+    },
+    {
+      "index": 181,
+      "instructions": [
+        "language:response_language"
+      ],
+      "thai": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "old_strict": [
+        true
+      ],
+      "old_loose": [
+        true
+      ]
+    },
+    {
+      "index": 182,
+      "instructions": [
+        "detectable_format:json_format"
+      ],
+      "thai": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "old_strict": [
+        true
+      ],
+      "old_loose": [
+        true
+      ]
+    },
+    {
+      "index": 183,
+      "instructions": [
+        "punctuation:no_comma"
+      ],
+      "thai": {
+        "strict": [
+          false
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          false
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "old_strict": [
+        false
+      ],
+      "old_loose": [
+        true
+      ]
+    },
+    {
+      "index": 184,
+      "instructions": [
+        "keywords:forbidden_words"
+      ],
+      "thai": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "old_strict": [
+        true
+      ],
+      "old_loose": [
+        true
+      ]
+    },
+    {
+      "index": 185,
+      "instructions": [
+        "combination:two_responses",
+        "punctuation:no_comma"
+      ],
+      "thai": {
+        "strict": [
+          true,
+          true
+        ],
+        "loose": [
+          true,
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true,
+          true
+        ],
+        "loose": [
+          true,
+          true
+        ]
+      },
+      "old_strict": [
+        true,
+        true
+      ],
+      "old_loose": [
+        true,
+        true
+      ]
+    },
+    {
+      "index": 186,
+      "instructions": [
+        "startend:quotation"
+      ],
+      "thai": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "old_strict": [
+        true
+      ],
+      "old_loose": [
+        true
+      ]
+    },
+    {
+      "index": 187,
+      "instructions": [
+        "detectable_format:number_bullet_lists"
+      ],
+      "thai": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "old_strict": [
+        true
+      ],
+      "old_loose": [
+        true
+      ]
+    },
+    {
+      "index": 188,
+      "instructions": [
+        "language:response_language"
+      ],
+      "thai": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "old_strict": [
+        true
+      ],
+      "old_loose": [
+        true
+      ]
+    },
+    {
+      "index": 189,
+      "instructions": [
+        "length_constraints:number_paragraphs"
+      ],
+      "thai": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "old_strict": [
+        true
+      ],
+      "old_loose": [
+        true
+      ]
+    },
+    {
+      "index": 190,
+      "instructions": [
+        "combination:two_responses"
+      ],
+      "thai": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "old_strict": [
+        true
+      ],
+      "old_loose": [
+        true
+      ]
+    },
+    {
+      "index": 191,
+      "instructions": [
+        "keywords:forbidden_words",
+        "detectable_content:number_placeholders"
+      ],
+      "thai": {
+        "strict": [
+          true,
+          true
+        ],
+        "loose": [
+          true,
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true,
+          true
+        ],
+        "loose": [
+          true,
+          true
+        ]
+      },
+      "old_strict": [
+        true,
+        true
+      ],
+      "old_loose": [
+        true,
+        true
+      ]
+    },
+    {
+      "index": 192,
+      "instructions": [
+        "startend:end_checker"
+      ],
+      "thai": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "old_strict": [
+        true
+      ],
+      "old_loose": [
+        true
+      ]
+    },
+    {
+      "index": 193,
+      "instructions": [
+        "keywords:existence"
+      ],
+      "thai": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "old_strict": [
+        true
+      ],
+      "old_loose": [
+        true
+      ]
+    },
+    {
+      "index": 194,
+      "instructions": [
+        "detectable_format:number_highlighted_sections",
+        "startend:quotation"
+      ],
+      "thai": {
+        "strict": [
+          true,
+          true
+        ],
+        "loose": [
+          true,
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true,
+          true
+        ],
+        "loose": [
+          true,
+          true
+        ]
+      },
+      "old_strict": [
+        true,
+        true
+      ],
+      "old_loose": [
+        true,
+        true
+      ]
+    },
+    {
+      "index": 195,
+      "instructions": [
+        "startend:end_checker"
+      ],
+      "thai": {
+        "strict": [
+          false
+        ],
+        "loose": [
+          false
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          false
+        ],
+        "loose": [
+          false
+        ]
+      },
+      "old_strict": [
+        false
+      ],
+      "old_loose": [
+        false
+      ]
+    },
+    {
+      "index": 196,
+      "instructions": [
+        "detectable_format:number_highlighted_sections"
+      ],
+      "thai": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "old_strict": [
+        true
+      ],
+      "old_loose": [
+        true
+      ]
+    },
+    {
+      "index": 197,
+      "instructions": [
+        "startend:quotation"
+      ],
+      "thai": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "old_strict": [
+        true
+      ],
+      "old_loose": [
+        true
+      ]
+    },
+    {
+      "index": 198,
+      "instructions": [
+        "detectable_format:number_highlighted_sections",
+        "detectable_format:title",
+        "detectable_content:postscript"
+      ],
+      "thai": {
+        "strict": [
+          true,
+          true,
+          true
+        ],
+        "loose": [
+          true,
+          true,
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true,
+          true,
+          true
+        ],
+        "loose": [
+          true,
+          true,
+          true
+        ]
+      },
+      "old_strict": [
+        true,
+        true,
+        true
+      ],
+      "old_loose": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "index": 199,
+      "instructions": [
+        "detectable_format:title"
+      ],
+      "thai": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "old_strict": [
+        true
+      ],
+      "old_loose": [
+        true
+      ]
+    },
+    {
+      "index": 200,
+      "instructions": [
+        "detectable_format:number_highlighted_sections",
+        "punctuation:no_comma",
+        "startend:end_checker"
+      ],
+      "thai": {
+        "strict": [
+          true,
+          true,
+          true
+        ],
+        "loose": [
+          true,
+          true,
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true,
+          true,
+          true
+        ],
+        "loose": [
+          true,
+          true,
+          true
+        ]
+      },
+      "old_strict": [
+        true,
+        true,
+        true
+      ],
+      "old_loose": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "index": 201,
+      "instructions": [
+        "keywords:existence"
+      ],
+      "thai": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "old_strict": [
+        true
+      ],
+      "old_loose": [
+        true
+      ]
+    },
+    {
+      "index": 202,
+      "instructions": [
+        "length_constraints:number_sentences"
+      ],
+      "thai": {
+        "strict": [
+          false
+        ],
+        "loose": [
+          false
+        ]
+      },
+      "length_checks": [
+        {
+          "position": 0,
+          "relation": "less than",
+          "threshold": 3,
+          "observed": 3
+        }
+      ],
+      "english_counters": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "old_strict": [
+        true
+      ],
+      "old_loose": [
+        true
+      ]
+    },
+    {
+      "index": 203,
+      "instructions": [
+        "detectable_content:number_placeholders"
+      ],
+      "thai": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "old_strict": [
+        true
+      ],
+      "old_loose": [
+        true
+      ]
+    },
+    {
+      "index": 204,
+      "instructions": [
+        "detectable_content:number_placeholders",
+        "language:response_language"
+      ],
+      "thai": {
+        "strict": [
+          true,
+          true
+        ],
+        "loose": [
+          true,
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true,
+          true
+        ],
+        "loose": [
+          true,
+          true
+        ]
+      },
+      "old_strict": [
+        true,
+        true
+      ],
+      "old_loose": [
+        true,
+        true
+      ]
+    },
+    {
+      "index": 205,
+      "instructions": [
+        "combination:two_responses",
+        "keywords:existence"
+      ],
+      "thai": {
+        "strict": [
+          true,
+          false
+        ],
+        "loose": [
+          true,
+          false
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true,
+          false
+        ],
+        "loose": [
+          true,
+          false
+        ]
+      },
+      "old_strict": [
+        true,
+        false
+      ],
+      "old_loose": [
+        true,
+        false
+      ]
+    },
+    {
+      "index": 206,
+      "instructions": [
+        "detectable_format:constrained_response"
+      ],
+      "thai": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "old_strict": [
+        true
+      ],
+      "old_loose": [
+        true
+      ]
+    },
+    {
+      "index": 207,
+      "instructions": [
+        "detectable_format:constrained_response"
+      ],
+      "thai": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "old_strict": [
+        true
+      ],
+      "old_loose": [
+        true
+      ]
+    },
+    {
+      "index": 208,
+      "instructions": [
+        "detectable_format:constrained_response"
+      ],
+      "thai": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "old_strict": [
+        true
+      ],
+      "old_loose": [
+        true
+      ]
+    },
+    {
+      "index": 209,
+      "instructions": [
+        "detectable_format:constrained_response"
+      ],
+      "thai": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "old_strict": [
+        true
+      ],
+      "old_loose": [
+        true
+      ]
+    },
+    {
+      "index": 210,
+      "instructions": [
+        "detectable_format:constrained_response"
+      ],
+      "thai": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "old_strict": [
+        true
+      ],
+      "old_loose": [
+        true
+      ]
+    },
+    {
+      "index": 211,
+      "instructions": [
+        "detectable_format:constrained_response"
+      ],
+      "thai": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "old_strict": [
+        true
+      ],
+      "old_loose": [
+        true
+      ]
+    },
+    {
+      "index": 212,
+      "instructions": [
+        "detectable_format:constrained_response"
+      ],
+      "thai": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "old_strict": [
+        true
+      ],
+      "old_loose": [
+        true
+      ]
+    },
+    {
+      "index": 213,
+      "instructions": [
+        "detectable_format:constrained_response"
+      ],
+      "thai": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "old_strict": [
+        true
+      ],
+      "old_loose": [
+        true
+      ]
+    },
+    {
+      "index": 214,
+      "instructions": [
+        "detectable_format:constrained_response"
+      ],
+      "thai": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "length_checks": [],
+      "english_counters": {
+        "strict": [
+          true
+        ],
+        "loose": [
+          true
+        ]
+      },
+      "old_strict": [
+        true
+      ],
+      "old_loose": [
+        true
+      ]
+    }
+  ]
+}

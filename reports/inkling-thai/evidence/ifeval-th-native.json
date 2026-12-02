@@ -1,0 +1,103 @@
+{
+    "name": "inkling-2-mini@ifeval-th",
+    "dataset_name": "ifeval-th",
+    "dataset_pretty_name": "IFEval-Thai",
+    "dataset_description": "IFEval Thai is a benchmark for evaluating instruction-following language models in Thai language, focusing on their ability to understand and respond to various prompts.",
+    "model_name": "inkling-2-mini",
+    "score": 82.7907,
+    "metrics": [
+        {
+            "name": "mean_prompt_level_strict",
+            "num": 215,
+            "score": 82.7907,
+            "macro_score": 82.7907,
+            "categories": [
+                {
+                    "name": [
+                        "default"
+                    ],
+                    "num": 215,
+                    "score": 82.7907,
+                    "macro_score": 82.7907,
+                    "subsets": [
+                        {
+                            "name": "default",
+                            "score": 82.7907,
+                            "num": 215
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "mean_prompt_level_loose",
+            "num": 215,
+            "score": 85.1163,
+            "macro_score": 85.1163,
+            "categories": [
+                {
+                    "name": [
+                        "default"
+                    ],
+                    "num": 215,
+                    "score": 85.1163,
+                    "macro_score": 85.1163,
+                    "subsets": [
+                        {
+                            "name": "default",
+                            "score": 85.1163,
+                            "num": 215
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "mean_inst_level_strict",
+            "num": 215,
+            "score": 87.9845,
+            "macro_score": 87.9845,
+            "categories": [
+                {
+                    "name": [
+                        "default"
+                    ],
+                    "num": 215,
+                    "score": 87.9845,
+                    "macro_score": 87.9845,
+                    "subsets": [
+                        {
+                            "name": "default",
+                            "score": 87.9845,
+                            "num": 215
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "mean_inst_level_loose",
+            "num": 215,
+            "score": 90.0775,
+            "macro_score": 90.0775,
+            "categories": [
+                {
+                    "name": [
+                        "default"
+                    ],
+                    "num": 215,
+                    "score": 90.0775,
+                    "macro_score": 90.0775,
+                    "subsets": [
+                        {
+                            "name": "default",
+                            "score": 90.0775,
+                            "num": 215
+                        }
+                    ]
+                }
+            ]
+        }
+    ],
+    "analysis": "N/A"
+}

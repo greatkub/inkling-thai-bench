@@ -1,0 +1,34 @@
+{
+    "name": "inkling-2-mini@openthaieval",
+    "dataset_name": "openthaieval",
+    "dataset_pretty_name": "OpenThaiEval",
+    "dataset_description": "Thai national examination questions (O-NET, TGAT, A-Level, etc.) testing general knowledge and reasoning in Thai language. Contains 1,232 questions across 17 exam types.",
+    "model_name": "inkling-2-mini",
+    "score": 0.7947,
+    "metrics": [
+        {
+            "name": "mean_acc",
+            "num": 1169,
+            "score": 0.7947,
+            "macro_score": 0.7947,
+            "categories": [
+                {
+                    "name": [
+                        "default"
+                    ],
+                    "num": 1169,
+                    "score": 0.7947,
+                    "macro_score": 0.7947,
+                    "subsets": [
+                        {
+                            "name": "all",
+                            "score": 0.7947,
+                            "num": 1169
+                        }
+                    ]
+                }
+            ]
+        }
+    ],
+    "analysis": "N/A"
+}

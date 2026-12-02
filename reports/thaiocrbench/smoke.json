@@ -1,0 +1,142 @@
+{
+  "n": 26,
+  "macro_mean": 0.6958997608388459,
+  "item_mean": 0.6958997608388459,
+  "tasks": {
+    "Chart parsing": {
+      "n": 2,
+      "mean_score": 0.9281479239710523,
+      "length_limited": 0,
+      "empty_final": 0
+    },
+    "Cognition VQA": {
+      "n": 2,
+      "mean_score": 0.99,
+      "length_limited": 0,
+      "empty_final": 0
+    },
+    "Diagram VQA": {
+      "n": 2,
+      "mean_score": 0.35714285714285715,
+      "length_limited": 0,
+      "empty_final": 0
+    },
+    "Document classification": {
+      "n": 2,
+      "mean_score": 1.0,
+      "length_limited": 0,
+      "empty_final": 0
+    },
+    "Document parsing": {
+      "n": 2,
+      "mean_score": 0.3472881355932203,
+      "length_limited": 1,
+      "empty_final": 0
+    },
+    "Fine-grained text recognition": {
+      "n": 2,
+      "mean_score": 0.6950769605352304,
+      "length_limited": 0,
+      "empty_final": 0
+    },
+    "Full-page OCR": {
+      "n": 2,
+      "mean_score": 0.8994806796977579,
+      "length_limited": 0,
+      "empty_final": 0
+    },
+    "Handwritten content extraction": {
+      "n": 2,
+      "mean_score": 0.2611617987275882,
+      "length_limited": 0,
+      "empty_final": 0
+    },
+    "Infographics": {
+      "n": 2,
+      "mean_score": 0.9852941176470589,
+      "length_limited": 0,
+      "empty_final": 0
+    },
+    "Key information extraction": {
+      "n": 2,
+      "mean_score": 0.7777777777777778,
+      "length_limited": 0,
+      "empty_final": 0
+    },
+    "Key information mapping": {
+      "n": 2,
+      "mean_score": 0.5,
+      "length_limited": 0,
+      "empty_final": 1
+    },
+    "Table parsing": {
+      "n": 2,
+      "mean_score": 0.851198199445482,
+      "length_limited": 0,
+      "empty_final": 0
+    },
+    "Text recognition": {
+      "n": 2,
+      "mean_score": 0.4541284403669725,
+      "length_limited": 0,
+      "empty_final": 0
+    }
+  },
+  "ids": [
+    "001FE313",
+    "002F2E16",
+    "0043560D",
+    "007591C0",
+    "00880A41",
+    "009E43EC",
+    "00D86CFC",
+    "00D88E3A",
+    "00DA177F",
+    "01359BA8",
+    "013FB45F",
+    "014D854C",
+    "0159AF30",
+    "016793CE",
+    "0172E827",
+    "01C67FA6",
+    "0221C8D1",
+    "022C7208",
+    "0264E638",
+    "031DB19D",
+    "032450D5",
+    "0373FAD3",
+    "0374539D",
+    "03E3B01D",
+    "03F62D14",
+    "051D6E89"
+  ],
+  "image_controls": [
+    {
+      "expected": "R7K42",
+      "answer": "R7K42",
+      "usage": {
+        "completion_tokens": 49,
+        "prompt_tokens": 90,
+        "total_tokens": 139,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "finish": "stop"
+    },
+    {
+      "expected": "B9N36",
+      "answer": "B9N36",
+      "usage": {
+        "completion_tokens": 49,
+        "prompt_tokens": 90,
+        "total_tokens": 139,
+        "prompt_tokens_details": {
+          "cached_tokens": 12
+        }
+      },
+      "finish": "stop"
+    }
+  ],
+  "reference_scores_checked": 26
+}

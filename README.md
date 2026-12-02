@@ -82,3 +82,18 @@ The judge command for other candidates expects its own judge server already runn
 ```bash
 .venv/bin/python scripts/prepare_thai_review.py outputs/thai-detail/inkling-2-mini-ud-q4-k-m/mtbench --out outputs/thai-detail/native-review
 ```
+
+## ThaiOCRBench image understanding
+
+The [ThaiOCRBench report](reports/thaiocrbench/README.md) tracks the 26-image smoke test and the full 2,808-item evaluation across 13 tasks. The smoke test selects two items from each of the 13 tasks. It also checks image delivery with two synthetic images and replays 26 reference predictions through the evaluator.
+
+After the environment setup above, run these commands from the repo root with the local model weights, BF16 projector and llama-server available.
+
+```bash
+bash scripts/setup-thaiocr.sh
+bash scripts/run-inkling-full.sh thaiocr-smoke
+bash scripts/run-inkling-full.sh thaiocr-full
+.venv/bin/python scripts/summarize_thaiocr.py
+```
+
+Completed responses are checkpointed in `outputs/thaiocrbench/official-low/`. Resume an interrupted run using the same command and model configuration. Use a fresh output directory when changing inference settings.

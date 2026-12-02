@@ -15,6 +15,10 @@ case "${1:-full}" in
     full) inkling_run=outputs/inkling-full ;;
     mtbench|recall) inkling_run=outputs/thai-detail/inkling-2-mini-ud-q4-k-m/$1 ;;
     ifeval-th-native) inkling_run=outputs/inkling-full/ifeval-th-native ;;
+    thaiocr-smoke|thaiocr-full)
+        inkling_run=outputs/thaiocrbench/official-low
+        slot_context=24576
+        ;;
     judge)
         judge_snapshot="$HOME/.cache/huggingface/hub/models--unsloth--Qwen3.8-27B-GGUF/snapshots/4af51b3542f775b0a8e4b310bfb3f17e01c306c9"
         inkling_weights="${JUDGE_WEIGHTS:-$judge_snapshot/Qwen3.8-27B-UD-Q4_K_M.gguf}"
@@ -25,7 +29,7 @@ case "${1:-full}" in
         reasoning_options=(--reasoning off --reasoning-budget 0)
         inkling_run=outputs/thai-detail/inkling-2-mini-ud-q4-k-m/mtbench-judge
         ;;
-    *) echo "Usage: bash scripts/run-inkling-full.sh [full|mtbench|recall|judge|ifeval-th-native]" >&2; exit 2 ;;
+    *) echo "Usage: bash scripts/run-inkling-full.sh [full|mtbench|recall|judge|ifeval-th-native|thaiocr-smoke|thaiocr-full]" >&2; exit 2 ;;
 esac
 mkdir -p "$inkling_run"
 
@@ -64,6 +68,10 @@ fi
 
 export INKLING_API_URL="http://127.0.0.1:$inkling_port/v1/chat/completions"
 export INKLING_MODEL=inkling-2-mini-ud-q4-k-m INKLING_BATCH_SIZE="$inkling_slots"
+if [[ ${1:-full} == thaiocr-* ]]; then
+    .venv/bin/python scripts/thaiocr.py "${1#thaiocr-}"
+    exit
+fi
 if [[ ${1:-full} == ifeval-th-native ]]; then
     bash scripts/run-inkling.sh ifeval-th-native
     exit

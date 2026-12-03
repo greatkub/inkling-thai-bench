@@ -1,5 +1,7 @@
 # Inkling 2 Mini on ThaiOCRBench
 
+**Paused with 2,619 responses saved and 189 images remaining.** [Task counts, outstanding IDs and resume instructions](checkpoint-2619.md)
+
 The 26-item smoke test passed. Two different control images produced the two expected codes under the same prompt. All 26 upstream reference scores reproduced within 1e-8. The table covers two examples per task and serves as a pipeline check. Full-run scores are pending.
 
 | Task | Smoke items | Mean score |
